@@ -1,0 +1,60 @@
+cat > .gitignore << 'EOF'
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+backend/env/
+*.egg-info/
+dist/
+build/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+backend/db.sqlite3
+backend/staticfiles/
+backend/media/
+
+# Node
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn
+
+# Build files
+frontend/dist/
+frontend/build/
+*.local
+
+# Cache & Temporary files
+*.cache
+.cache/
+tts_cache/
+backend/tts_cache/
+public/tts_cache/
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+EOF

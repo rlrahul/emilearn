@@ -1,0 +1,235 @@
+.welcome-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.background-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bear-container {
+  position: absolute;
+  left: 5%;
+  bottom: 10%;
+  width: 35%;
+  height: auto;
+  z-index: 1;
+}
+
+.bear-image {
+  width: 100%;
+  height: auto;
+  transform: scaleX(-1);
+  transition: opacity 0.3s ease-in-out;
+}
+
+.rectangle-container {
+  position: absolute;
+  right: 20%;
+  bottom: 40%;
+  width: 35%;
+  height: auto;
+  z-index: 1;
+}
+
+.rectangle-image {
+  width: 100%;
+  height: auto;
+}
+
+.greeting-text {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 80%;
+  z-index: 2;
+}
+
+.greeting-text h1 {
+  font-family: 'Sassoon Primary Std', 'Comic Sans MS', 'Marker Felt', 'Arial Rounded MT Bold', sans-serif;
+  font-weight: bold;
+  font-size: 4rem;
+  margin-bottom: 0.1em;
+  color: #333;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+.greeting-text1 {
+  font-family: 'Sassoon Primary Std', 'Comic Sans MS', 'Marker Felt', 'Arial Rounded MT Bold', sans-serif;
+  font-weight: bold;
+  font-size: 4.2em;
+  margin-bottom: 0.1em;
+  color: #333;
+}
+
+
+.greeting-text p {
+    font-family: 'Sassoon Primary Std', 'Comic Sans MS', 'Marker Felt', 'Arial Rounded MT Bold', sans-serif;
+  font-weight: normal;
+  font-size: 3.5em;
+  color: #333;
+  margin: 0 0 1rem 0;
+  animation: fadeInUp 0.8s ease-out 0.3s forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scaleX(-1) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(-1) scale(1);
+  }
+}
+.status-text{
+  font-family: 'Sassoon Primary Std', 'Comic Sans MS', 'Marker Felt', 'Arial Rounded MT Bold', sans-serif;
+
+}
+.greeting-step-1,
+.greeting-step-2 {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mood-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.mood-button-container {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+.mood-background {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.mood-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  width: 80px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.mood-button:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.thumb-icon {
+  width: 100%;
+  height: 160%;
+  padding-bottom: 20px;
+  object-fit: contain;
+}
+
+.start-learning {
+  position: absolute;
+  bottom: -170px;
+  left: 80%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  width: 100%;
+  animation: buttonEntrance 1.2s ease-out forwards;
+}
+
+@keyframes buttonEntrance {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(50px) scale(0.5) rotate(-10deg);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-10px) scale(1.1) rotate(5deg);
+  }
+  75% {
+    transform: translateX(-50%) translateY(5px) scale(0.95) rotate(-2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1) rotate(0);
+  }
+}
+
+.start-learning button {
+  background-color: #009FD5;
+  color: white;
+  font-family: 'Sassoon Primary Std', 'Comic Sans MS', 'Marker Felt', 'Arial Rounded MT Bold', sans-serif;
+  padding: 18px 35px;
+  border: none;
+  border-radius: 8px;
+  font-size: 35px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+  text-transform: none;
+}
+
+.start-learning button:hover {
+  background-color: #0085b3;
+}
+
+.start-learning button a {
+  color: white;
+  text-decoration: none;
+  font-family: 'Sassoon Primary Std', 'Comic Sans MS', 'Marker Felt', 'Arial Rounded MT Bold', sans-serif;
+}
+.mood-button.disabled,
+.thumb-icon.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,126 @@
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.login-image-container {
+  width: 100%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+}
+
+.login-image {
+  padding-top: 240px;;
+  width: 100%;
+  max-width: 50rem;
+  object-fit: contain;
+}
+
+.login-form-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  padding: 1rem;
+  
+}
+
+.login-form-wrapper {
+  width: 100%;
+  max-width: 28rem;
+  
+}
+
+.login-form {
+  width: 100%;
+  background: white;
+  border-radius: 0.5rem;
+ 
+  border-color: rgb(81, 162, 206);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem 2rem;
+}
+/* In App.css or index.css */
+@font-face {
+  font-family: 'Sassoon Primary Std';
+  src: url('/fonts/SassoonPrimaryStd.woff2') format('woff2'),
+       url('/fonts/SassoonPrimaryStd.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.next-button,
+.previous-button {
+  font-family: 'Sen', sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: rgb(22, 193, 167);
+  transition: background-color 0.3s ease;
+  background-color: rgb(22, 193, 167);
+  margin-top: 0;
+  margin-bottom: 0px;
+  color: white;
+}
+
+
+.login-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+  font-family: "'Comic Neue', sans-serif";
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  font-family: "'Comic Neue', sans-serif";
+}
+
+.form-link {
+  color: #101011;
+  font-size: 0.875rem;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: "'Comic Neue', sans-serif";
+}
+
+.form-link:hover {
+  color: #3c37da;
+}
+
+.message-error {
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .login-container {
+    flex-direction: row;
+  }
+  
+  .login-image-container,
+  .login-form-container {
+    width: 50%;
+    height: 100vh;
+  }
+}

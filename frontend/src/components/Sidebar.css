@@ -1,0 +1,57 @@
+.fixed-sidebar {
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.list-group-item-action {
+
+  color: var(--bs-list-group-action-color);
+  text-align: inherit;
+  transition: all 0.3s ease;
+  padding: 1rem 1.5rem;
+}
+
+.list-group-item-action:hover {
+  background-color: #f8f9fa;
+}
+
+.custom-active {
+  background-color: #009fd5 !important;
+  color: white !important;
+}
+
+.nav-icon {
+  font-size: 1.5rem;
+  color: #6c757d;
+}
+
+.custom-active .nav-icon {
+  color: white !important;
+}
+
+.sidebar-upgrade {
+  position: absolute;
+  bottom: 0;
+  
+  background: linear-gradient(135deg, #009fd5, #007bff);
+  color: white;
+  padding: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-upgrade .btn {
+  width: 100%;
+  margin-top: 1rem;
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  color: #009fd5;
+  border: none;
+  padding: 0.75rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.sidebar-upgrade .btn:hover {
+  background: linear-gradient(135deg, #e9ecef, #ffffff);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 159, 213, 0.2);
+}

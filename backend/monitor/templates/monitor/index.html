@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wave Monitor</title>
+<style>
+body { font-family: Arial, sans-serif; background: #111; color: #eee; display:flex; flex-direction:column; align-items:center; }
+video, canvas { transform: scaleX(-1); } /* mirror */
+#overlay { position: absolute; left: 0; top: 0; }
+#container { position: relative; display:inline-block; }
+#status { margin-top: 10px; }
+</style>
+</head>
+<body>
+<h1>Wave Monitor (client-side detection)</h1>
+<div id="container">
+<video id="input_video" autoplay playsinline width="640" height="480"></video>
+<canvas id="output_canvas" width="640" height="480"></canvas>
+</div>
+<div id="status">Status: <span id="status_text">initializing...</span></div>
+<div id="controls" style="margin-top:10px;">
+    <button id="start_btn">Start Camera</button>
+    <button id="stop_btn" disabled>Stop Camera</button>
+</div>
+<div id="speech_box" style="display:none; margin-top:12px; background:#222; color:#fff; padding:10px 14px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,.6); font-size:18px;">
+    </div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_detection/face_detection.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script type="module">
+    // Import required classes
+    import { Camera } from 'https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js';
+    import { Hands, HAND_CONNECTIONS } from 'https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js';
+    import { drawConnectors, drawLandmarks } from 'https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js';
+    // import { FaceDetection } from 'https://cdn.jsdelivr.net/npm/@mediapipe/face_detection/face_detection.js';
+    
+    // Make them available globally for wave_frontend.js
+    window.Camera = Camera;
+    window.Hands = Hands;
+    window.HAND_CONNECTIONS = HAND_CONNECTIONS;
+    window.drawConnectors = drawConnectors;
+    window.drawLandmarks = drawLandmarks;
+    // window.FaceDetection = FaceDetection;
+</script>
+
+<script src="/static/monitor/js/wave_frontend.js"></script>
+
+</body>
+</html>
